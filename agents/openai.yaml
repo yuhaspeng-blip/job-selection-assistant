@@ -1,0 +1,4 @@
+interface:
+  display_name: "求职选岗助手"
+  short_description: "从公开招聘入口采集与分析岗位，按履历和兴趣筛选推荐投递机会"
+  default_prompt: "用 $job-selection-assistant 帮我分析这家公司的公开招聘岗位，并按我的经历推荐投递机会。"
